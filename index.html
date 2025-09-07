@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HBO Max — Clone (Estudo)</title>
+  <meta name="description" content="Clone educativo do site HBO Max para estudos de HTML, CSS (animações, grid, flex) e responsividade." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navwrap">
+      <a class="logo" href="#home" aria-label="Página inicial">
+        <img src="assets/img/logo.svg" alt="Logo HBO Max (clone educacional)" />
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn ghost" href="#login">Entrar</a>
+        <a class="btn solid" href="#assinar">Assine já</a>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menu móvel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <h1 class="title">Filmes, séries e esportes ao vivo.<br><span>Em um só lugar.</span></h1>
+      <p class="subtitle">Clone educacional com foco em <strong>CSS Grid</strong>, <strong>Flexbox</strong> e <strong>animações</strong>.</p>
+      <div class="cta-row">
+        <a class="btn solid lg" href="#assinar">Começar agora</a>
+        <a class="btn ghost lg" href="#catalogo">Ver catálogo</a>
+      </div>
+      <p class="disclaimer">Projeto para fins de estudo — não é o site oficial.</p>
+    </div>
+    <div class="hero-bg"></div>
+  </section>
+
+  <!-- Catálogo -->
+  <main id="catalogo" class="section">
+    <div class="container">
+      <h2 class="section-title">Destaques para você</h2>
+      <div class="grid-cards">
+        
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-01.svg" alt="Poster 01" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 01</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-02.svg" alt="Poster 02" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 02</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-03.svg" alt="Poster 03" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 03</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-04.svg" alt="Poster 04" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 04</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-05.svg" alt="Poster 05" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 05</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-06.svg" alt="Poster 06" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 06</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-07.svg" alt="Poster 07" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 07</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-08.svg" alt="Poster 08" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 08</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-09.svg" alt="Poster 09" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 09</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-10.svg" alt="Poster 10" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 10</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-11.svg" alt="Poster 11" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 11</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="card reveal">
+  <div class="card-media">
+    <img src="assets/img/thumb-12.svg" alt="Poster 12" loading="lazy" />
+  </div>
+  <div class="card-body">
+    <h3>Título 12</h3>
+    <p>Uma breve descrição do conteúdo para demonstração.</p>
+    <div class="card-actions">
+      <a href="#" class="btn ghost sm">Detalhes</a>
+      <a href="#" class="btn solid sm">Assistir</a>
+    </div>
+  </div>
+</article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Planos -->
+  <section id="planos" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Escolha seu plano</h2>
+      <div class="plans">
+        <article class="plan">
+          <h3>Mobile</h3>
+          <p class="price"><small>R$</small>19,90<span>/mês</span></p>
+          <ul>
+            <li>1 tela por vez</li>
+            <li>Qualidade boa</li>
+            <li>Baixe para ver offline</li>
+          </ul>
+          <a href="#assinar" class="btn solid full">Assinar</a>
+        </article>
+        <article class="plan featured">
+          <div class="ribbon">Popular</div>
+          <h3>Multitelas</h3>
+          <p class="price"><small>R$</small>27,90<span>/mês</span></p>
+          <ul>
+            <li>Até 3 telas simultâneas</li>
+            <li>Qualidade máxima</li>
+            <li>Perfis para família</li>
+          </ul>
+          <a href="#assinar" class="btn gradient full">Assinar</a>
+        </article>
+        <article class="plan">
+          <h3>Anual</h3>
+          <p class="price"><small>R$</small>239,90<span>/ano</span></p>
+          <ul>
+            <li>Economize 20%</li>
+            <li>Todas as vantagens</li>
+            <li>Suporte preferencial</li>
+          </ul>
+          <a href="#assinar" class="btn solid full">Assinar</a>
+        </article>
+      </div>
+      <p class="text-center note">Valores fictícios, apenas para finalidade didática.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Este é o site oficial?</summary>
+          <p>Não. É um clone educacional desenvolvido para estudo de HTML e CSS.</p>
+        </details>
+        <details>
+          <summary>Preciso de JavaScript?</summary>
+          <p>Não necessariamente. A maioria das interações aqui são CSS puro. Um JS leve pode ser usado para o menu mobile.</p>
+        </details>
+        <details>
+          <summary>Posso usar este projeto no meu portfólio?</summary>
+          <p>Sim! Apenas deixe claro que é um clone educacional e não o site original.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footwrap">
+      <a class="logo small" href="#home" aria-label="Página inicial">
+        <img src="assets/img/logo.svg" alt="HBO Max Clone" />
+      </a>
+      <nav class="foot-links" aria-label="Links do rodapé">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <p class="copy">© 2025 HBO Max — Clone educacional. Feito por você 💜</p>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile simples (opcional)
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      toggle.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
